@@ -1,1 +1,3 @@
 Welcome to the CheckIn24 wiki!
+
+[Current Functionality (v0.1.0-alpha)](https://github.com/sergcam/CheckIn24/wiki/Current-Fuctionality-(v0.1.0%E2%80%90alpha))
