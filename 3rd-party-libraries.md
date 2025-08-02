@@ -1,7 +1,3 @@
-[androidx](https://github.com/androidx/androidx)
-[kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization)
-[compose-qr-code](https://github.com/lightsparkdev/compose-qr-code)
-
 | Library    | Author | License |
 | -------- | ------- | ------- |
 | [androidx](https://github.com/androidx/androidx) | [Google](https://github.com/google) | Apache-2.0 |
